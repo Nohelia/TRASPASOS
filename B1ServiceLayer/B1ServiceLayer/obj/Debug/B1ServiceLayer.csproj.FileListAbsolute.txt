@@ -1,0 +1,121 @@
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\B1ServiceLayer.pdb
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.OData.Client.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.OData.Core.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.OData.Edm.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.Spatial.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Buffers.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.IO.Pipelines.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Memory.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Text.Json.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.ValueTuple.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.OData.Client.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.OData.Core.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.OData.Edm.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.Spatial.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Buffers.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.IO.Pipelines.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Memory.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Text.Json.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.ValueTuple.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\obj\Debug\B1ServiceLayer.csproj.CoreCompileInputs.cache
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\obj\Debug\B1ServiceLayer.csproj.CopyComplete
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\obj\Debug\B1ServiceLayer.pdb
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.Data.Edm.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Spatial.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.Data.Edm.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\Newtonsoft.Json.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Spatial.xml
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\de\Microsoft.Data.Edm.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\es\Microsoft.Data.Edm.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\fr\Microsoft.Data.Edm.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\it\Microsoft.Data.Edm.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\ja\Microsoft.Data.Edm.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\ko\Microsoft.Data.Edm.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\ru\Microsoft.Data.Edm.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\zh-Hans\Microsoft.Data.Edm.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\zh-Hant\Microsoft.Data.Edm.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\de\System.Spatial.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\es\System.Spatial.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\fr\System.Spatial.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\it\System.Spatial.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\ja\System.Spatial.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\ko\System.Spatial.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\ru\System.Spatial.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\zh-Hans\System.Spatial.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\zh-Hant\System.Spatial.resources.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\B1ServiceLayer.dll.config
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\bin\Debug\B1ServiceLayer.dll
+C:\Users\ndiaz\Documents\dev\B1ServiceLayer\B1ServiceLayer\obj\Debug\B1ServiceLayer.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\B1ServiceLayer.dll.config
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\B1ServiceLayer.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\B1ServiceLayer.pdb
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.Data.Edm.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.OData.Client.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.OData.Core.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.OData.Edm.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.Spatial.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Newtonsoft.Json.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Buffers.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.ComponentModel.Annotations.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.IO.Pipelines.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Memory.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Numerics.Vectors.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Spatial.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Text.Encodings.Web.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Text.Json.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.ValueTuple.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.Data.Edm.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.OData.Client.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.OData.Core.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.OData.Edm.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Microsoft.Spatial.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\Newtonsoft.Json.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Buffers.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.IO.Pipelines.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Memory.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Numerics.Vectors.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Spatial.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Text.Encodings.Web.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Text.Json.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\System.ValueTuple.xml
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\de\Microsoft.Data.Edm.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\es\Microsoft.Data.Edm.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\fr\Microsoft.Data.Edm.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\it\Microsoft.Data.Edm.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\ja\Microsoft.Data.Edm.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\ko\Microsoft.Data.Edm.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\ru\Microsoft.Data.Edm.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\zh-Hans\Microsoft.Data.Edm.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\zh-Hant\Microsoft.Data.Edm.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\de\System.Spatial.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\es\System.Spatial.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\fr\System.Spatial.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\it\System.Spatial.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\ja\System.Spatial.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\ko\System.Spatial.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\ru\System.Spatial.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\zh-Hans\System.Spatial.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\bin\Debug\zh-Hant\System.Spatial.resources.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\obj\Debug\B1ServiceLayer.csproj.AssemblyReference.cache
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\obj\Debug\B1ServiceLayer.csproj.CoreCompileInputs.cache
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\obj\Debug\B1Servic.97C59392.Up2Date
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\obj\Debug\B1ServiceLayer.dll
+C:\For Share\Bases QAS\TS-Entregable\proy-exe\B1ServiceLayer\B1ServiceLayer\obj\Debug\B1ServiceLayer.pdb
